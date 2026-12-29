@@ -12,7 +12,7 @@ std::string GEngine::m_version = "v1.2.1";
 
 std::string GEngine::m_credits = "ItsBrank, TheFeckless";
 
-std::string GEngine::m_links = "https://codeberg.org/CodeRedModding/CodeRed-Generator";
+std::string GEngine::m_links = "https://github.com/CodeRedModding/CodeRed-Generator";
 
 const std::string& GEngine::GetName()
 {
